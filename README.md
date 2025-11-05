@@ -18,3 +18,4 @@ the project and other initiatives. The data is provided with the approval of the
 These tools (provided here for convenience) have not been reviewed by IUPAC nor are they endorsed by IUPAC.
 * [JSmol/JSpecView](https://sourceforge.net/projects/jmol/)
 * [jcamp](https://github.com/nzhagen/jcamp/): Python library for parsing JCAMP-DX files
+* [OpenChrom](https://www.openchrom.net): Java application that can handle JDX files for various instrument types
